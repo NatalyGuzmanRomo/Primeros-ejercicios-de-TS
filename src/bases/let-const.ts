@@ -14,3 +14,4 @@ console.log("Producto: ", productThree,"  ", "$", productThreePrice)
 console.log("------------------------")
 console.log("TOTAL:            ","$", total)
 console.log("========================")
+
