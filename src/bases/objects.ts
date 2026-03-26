@@ -58,7 +58,7 @@ console.log(user.msg);
 if(userDos.msg === undefined){
     console.log("No tengo valor");
 } else {
-    console.log("Tebgo valor");
+    console.log("Tengo valor");
 }
 //¿Cómo marco una propiedad como opcional?
 
